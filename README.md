@@ -32,7 +32,7 @@ With two teammates, I explored reinforcement learning and Monte Carlo tree searc
 
 **Skills:** Reinforcement learning · Monte Carlo tree search · State representation · Teamwork
 
-[Explore the repository](https://github.com/yGifoom/pokemon-showdown_sim_for_MCTS)
+[Agent code](https://github.com/yGifoom/glorIA) · [Battle simulator](https://github.com/yGifoom/pokemon-showdown_sim_for_MCTS)
 
 ### 📊 Italian European election analysis
 
@@ -40,8 +40,16 @@ A team project investigating representation in the 2019 European elections throu
 
 **Skills:** Python · Pandas · Data visualization · Statistical analysis
 
-[Explore the analysis](https://github.com/yGifoom/Italian-EU-election-analysis)
+[![Vote distribution plot from the original election project](https://raw.githubusercontent.com/yGifoom/Italian-EU-election-analysis/main/plots/vote_distribution_per_circ2.png)](https://ygifoom.github.io/Italian-EU-election-analysis/)
+
+[Explore the interactive results](https://ygifoom.github.io/Italian-EU-election-analysis/) · [Original analysis and code](https://github.com/yGifoom/Italian-EU-election-analysis)
 
 ---
 
 I'm interested in **AI, computer vision, hardware, and systems**—and in collaborating on projects that bring them together.
+
+## GitHub activity
+
+[![GitHub contribution streak and totals](https://streak-stats.demolab.com/?user=yGifoom&theme=tokyonight)](https://github.com/yGifoom#js-contribution-activity)
+
+[![GitHub contribution calendar](https://ghchart.rshah.org/4c88df/yGifoom)](https://github.com/yGifoom#js-contribution-activity)
