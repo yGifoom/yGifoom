@@ -36,13 +36,13 @@ With two teammates, I explored reinforcement learning and Monte Carlo tree searc
 
 ### 📊 Italian European election analysis
 
-A team project investigating representation in the 2019 European elections through data collection, visualization, and statistical evaluation.
+A team project investigating candidate strategies, "towny" filler candidates, and voter representation in the 2019 Italian European Parliament elections across all 20 regions and 7,915 municipalities.
 
-**Skills:** Python · Pandas · Data visualization · Statistical analysis
+**Skills:** Python · Pandas · GeoPandas · Data visualization · Statistical analysis
 
-[![Vote distribution plot from the original election project](https://raw.githubusercontent.com/yGifoom/Italian-EU-election-analysis/main/plots/vote_distribution_per_circ2.png)](https://ygifoom.github.io/Italian-EU-election-analysis/)
+[![Interactive Italy map explorer for the 2019 European elections study](https://raw.githubusercontent.com/yGifoom/Italian-EU-election-analysis/main/docs/preview.png)](https://ygifoom.github.io/Italian-EU-election-analysis/)
 
-[Explore the interactive results](https://ygifoom.github.io/Italian-EU-election-analysis/) · [Original analysis and code](https://github.com/yGifoom/Italian-EU-election-analysis)
+[Explore the interactive Italy map](https://ygifoom.github.io/Italian-EU-election-analysis/) · [Original analysis and code](https://github.com/yGifoom/Italian-EU-election-analysis)
 
 ---
 
