@@ -50,6 +50,7 @@ I'm interested in **AI, computer vision, hardware, and systems**—and in collab
 
 ## GitHub activity
 
-[![GitHub contribution streak and totals](https://streak-stats.demolab.com/?user=yGifoom&theme=tokyonight)](https://github.com/yGifoom#js-contribution-activity)
-
-[![GitHub contribution calendar](https://ghchart.rshah.org/4c88df/yGifoom)](https://github.com/yGifoom#js-contribution-activity)
+<p>
+  <a href="https://github.com/yGifoom#js-contribution-activity"><img height="150" src="https://github-readme-stats.vercel.app/api?username=yGifoom&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;hide_rank=true" alt="GitHub stats for yGifoom, including commits, pull requests, issues, and stars"></a>
+  <a href="https://github.com/yGifoom#js-contribution-activity"><img height="150" src="https://streak-stats.demolab.com/?user=yGifoom&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub contribution total and current and longest streaks for yGifoom"></a>
+</p>
