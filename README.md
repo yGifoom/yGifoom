@@ -1,16 +1,47 @@
-## Hi there 👋
+# Hi, I'm Giovanni 👋
 
-<!--
-**yGifoom/yGifoom** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a computer science master's student at EPFL, exploring the intersection of **AI, computer vision, and hardware**. I enjoy turning research ideas into working systems—from predicting how vehicles move to building tools for coding agents.
 
-Here are some ideas to get you started:
+## 🚀 Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚗 Anytime trajectory prediction
+
+With my team, I worked on a lightweight anytime trajectory prediction model for autonomous vehicles, comparing architectures, running benchmarks, and improving training stability.
+
+![Animation from the trajectory prediction project](https://raw.githubusercontent.com/Pmk2021/VisualThinkingProjectWebsite/main/assets/carousel/sample_gif_1.gif)
+
+**Skills:** Machine learning · Model evaluation · Benchmarking · Experimental design
+
+[Explore the team’s code](https://github.com/Pmk2021/VisualThinkingProject) · [Project website repository](https://github.com/Pmk2021/VisualThinkingProjectWebsite)
+
+### 🛩️ UAV vision and mapping
+
+I worked on a UAV-based computer vision pipeline for object localization and mapping, from architecture and sensor processing to hardware-accelerated dependencies and field testing.
+
+**Skills:** Computer vision · Python · NVIDIA Jetson · Multiprocessing · Systems integration
+
+### 🤖 Coding-agent harnesses
+
+At EPFL's Dependable Systems Lab, I researched coding-agent harnesses and designed a Claude Code CLI plugin for a self-improving harness. Our experiments explored optimization of real digital designs, including power and area.
+
+**Skills:** Agent tooling · Experimental evaluation · Digital design · Systems research
+
+### 🎮 Pokémon battle agent
+
+With two teammates, I explored reinforcement learning and Monte Carlo tree search for Pokémon battles, focusing on simulation and state representation.
+
+**Skills:** Reinforcement learning · Monte Carlo tree search · State representation · Teamwork
+
+[Explore the repository](https://github.com/yGifoom/pokemon-showdown_sim_for_MCTS)
+
+### 📊 Italian European election analysis
+
+A team project investigating representation in the 2019 European elections through data collection, visualization, and statistical evaluation.
+
+**Skills:** Python · Pandas · Data visualization · Statistical analysis
+
+[Explore the analysis](https://github.com/yGifoom/Italian-EU-election-analysis)
+
+---
+
+I'm interested in **AI, computer vision, hardware, and systems**—and in collaborating on projects that bring them together.
