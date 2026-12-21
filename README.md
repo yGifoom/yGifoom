@@ -40,9 +40,9 @@ A team project investigating candidate strategies, "towny" filler candidates, an
 
 **Skills:** Python · Pandas · GeoPandas · Data visualization · Statistical analysis
 
-[![Interactive Italy map explorer for the 2019 European elections study](https://raw.githubusercontent.com/yGifoom/Italian-EU-election-analysis/main/docs/preview.png)](https://ygifoom.github.io/Italian-EU-election-analysis/)
+[![Animated preview of the interactive Italy map explorer for the 2019 European elections study](https://raw.githubusercontent.com/yGifoom/Italian-EU-election-analysis/main/docs/preview.gif)](https://ygifoom.github.io/Italian-EU-election-analysis/)
 
-[Explore the interactive Italy map](https://ygifoom.github.io/Italian-EU-election-analysis/) · [Original analysis and code](https://github.com/yGifoom/Italian-EU-election-analysis)
+[Explore the interactive Italy map (EN)](https://ygifoom.github.io/Italian-EU-election-analysis/) · [Versione italiana (IT)](https://ygifoom.github.io/Italian-EU-election-analysis/?lang=it) · [Original analysis and code](https://github.com/yGifoom/Italian-EU-election-analysis)
 
 ---
 
